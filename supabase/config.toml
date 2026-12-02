@@ -1,0 +1,9 @@
+project_id = "reconecta"
+
+[auth]
+enable_signup = false
+site_url = "http://localhost:8000"
+additional_redirect_urls = ["http://localhost:8000/painel.html"]
+
+[functions.invite-collaborator]
+verify_jwt = false

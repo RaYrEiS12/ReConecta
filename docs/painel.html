@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Painel | ReConecta</title><link rel="stylesheet" href="./assets/style.css"><script type="module" src="./assets/app.js"></script></head>
+<body><header class="top"><a class="brand" href="./">Re<span>Conecta</span></a><button id="logout" hidden>Sair</button></header>
+<main class="shell">
+<p id="notice" role="status" aria-live="polite"></p>
+<section id="login" class="box auth">
+<h1>Entrar no painel</h1>
+<form id="login-form"><label>E-mail<input name="email" type="email" autocomplete="email" required></label><label>Senha<input name="password" type="password" autocomplete="current-password" required></label><button>Entrar</button></form>
+<form id="reset-form" hidden><label>E-mail<input name="email" type="email" autocomplete="email" required></label><button>Enviar link</button></form>
+<button id="show-reset" class="plain" type="button">Esqueci minha senha</button>
+</section>
+<section id="password" class="box auth" hidden><h1>Definir senha</h1><form id="password-form"><label>Nova senha<input name="password" type="password" minlength="8" autocomplete="new-password" required></label><button>Salvar senha</button></form></section>
+<section id="dashboard" hidden>
+<div class="heading"><div><p class="eyebrow">OPERAÇÃO DOS PONTOS DE COLETA</p><h1>Painel de eletrônicos</h1><p id="identity"></p></div><button id="new-item">Registrar item</button></div>
+<section aria-label="Indicadores" class="metrics">
+<article><span>Itens recebidos</span><strong id="received">—</strong></article>
+<article><span>Celulares recuperados</span><strong id="recovered">—</strong></article>
+<article><span>Celulares doados</span><strong id="donated">—</strong></article>
+<article><span>Peso para reciclagem</span><strong id="recycled_kg">—</strong></article>
+</section>
+<section class="box"><h2>Registros</h2><form id="filters" class="row"><label>Tipo<select name="type"><option value="">Todos</option></select></label><label>Status<select name="status"><option value="">Todos</option></select></label><button>Filtrar</button></form>
+<div class="table-wrap" tabindex="0" aria-label="Tabela de eletrônicos"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader">Código</th><th role="columnheader">Eletrônico</th><th role="columnheader">Ponto</th><th role="columnheader">Recebido em</th><th role="columnheader">Peso</th><th role="columnheader">Status</th><th role="columnheader">Ação</th></tr></thead><tbody id="items" role="rowgroup"></tbody></table></div>
+<div class="pagination"><button type="button" id="previous">Anterior</button><span id="page"></span><button type="button" id="next">Próxima</button></div></section>
+<section id="team" class="box" hidden><h2>Equipe e pontos de coleta</h2>
+<div class="admin-grid">
+<form id="point-form"><h3>Pontos de coleta</h3><label>Ponto<select name="id" id="point-edit"></select></label><label>Nome<input name="name" required maxlength="100"></label><button>Salvar ponto</button></form>
+<form id="invite-form"><h3>Convidar colaborador</h3><label>E-mail<input name="email" type="email" required></label><label>Ponto de coleta<select name="pointId" class="points" required></select></label><button>Enviar convite</button></form>
+<form id="membership-form"><h3>Acesso de colaboradores</h3><label>Colaborador<select name="user_id" id="members" required></select></label><label>Ponto de coleta<select name="point_id" class="points" required></select></label><div class="row"><button value="grant">Vincular</button><button value="revoke" class="plain">Remover vínculo</button></div></form>
+</div><ul id="memberships" aria-label="Vínculos ativos"></ul></section>
+</section>
+</main>
+<dialog id="editor"><form id="item-form"><h2 id="editor-title">Registrar item</h2><p id="editor-error" role="status"></p>
+<label>Tipo<select name="type" required></select></label><label>Descrição<input name="description" maxlength="500" required></label>
+<label>Data de recebimento<input name="received_on" type="date" required></label><label>Ponto de coleta<select name="point_id" class="points" required></select></label>
+<label>Peso em kg (opcional)<input name="weight_kg" type="number" min="0" max="999999.999" step="0.001"></label><label id="status-label">Status<select name="status"></select></label>
+<div class="row"><button>Salvar</button><button type="button" id="close-editor" class="plain">Cancelar</button></div></form></dialog>
+</body></html>
