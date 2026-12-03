@@ -1,8 +1,31 @@
-# ReConecta
+# ReConecta — Reaproveitamento de Eletrônicos
 
-Sistema web com impacto socioambiental que acompanha eletrônicos usados da coleta à doação, venda ou reciclagem. Desenvolvido com HTML, CSS, JavaScript e Supabase, com indicadores de impacto e controle de acesso por ponto de coleta.
+![ReConecta. Uma segunda vida para seus eletrônicos. Coleta → Triagem → Destino.](assets/reconecta-banner.webp)
 
-Protótipo acadêmico para acompanhar a coleta, a triagem e o destino de eletrônicos. O Canvas de negócio social propõe Samambaia Sul, DF, como futuro piloto. Os pontos, contas de teste e itens usados na demonstração são fictícios.
+<p align="center">
+  <img alt="Situação · Em desenvolvimento" src="https://img.shields.io/static/v1?label=Situa%C3%A7%C3%A3o&amp;message=Em%20desenvolvimento&amp;color=2C805F&amp;style=for-the-badge">
+  <img alt="Frontend · HTML, CSS e JavaScript" src="https://img.shields.io/static/v1?label=Frontend&amp;message=HTML%2C%20CSS%20e%20JavaScript&amp;color=426F54&amp;style=for-the-badge">
+  <img alt="Backend · Supabase" src="https://img.shields.io/static/v1?label=Backend&amp;message=Supabase&amp;color=24805C&amp;style=for-the-badge">
+  <img alt="Banco · PostgreSQL" src="https://img.shields.io/static/v1?label=Banco&amp;message=PostgreSQL&amp;color=315E78&amp;style=for-the-badge">
+  <img alt="Hospedagem · GitHub Pages" src="https://img.shields.io/static/v1?label=Hospedagem&amp;message=GitHub%20Pages&amp;color=364A42&amp;style=for-the-badge">
+</p>
+
+<p align="center">
+  <a href="https://rayreis12.github.io/ReConecta/">Acessar o site</a> ·
+  <a href="https://github.com/RaYrEiS12/Portfolio/blob/main/Canvas_ReConecta.pdf">Ver Canvas em PDF</a>
+</p>
+
+O **ReConecta** é um projeto acadêmico de impacto socioambiental que acompanha eletrônicos usados da coleta à doação, venda ou reciclagem. O painel reúne autenticação, controle de acesso por ponto de coleta e indicadores de impacto. A ideia nasceu de um Canvas de Modelo de Negócio Social que propõe um piloto em Samambaia Sul, DF. Os pontos e os registros de demonstração são fictícios.
+
+## Tecnologias e ferramentas
+
+| Tecnologia | Uso no ReConecta |
+| --- | --- |
+| HTML5, CSS3 e JavaScript | Página inicial, formulários, filtros e painel responsivo. |
+| Supabase Auth | Login, gerenciamento de sessão e recuperação de senha. |
+| PostgreSQL e RLS | Cadastro dos eletrônicos, regras de triagem e acesso restrito por ponto de coleta. |
+| Supabase Edge Functions | Código para o convite de colaboradores. |
+| Git, GitHub e GitHub Pages | Versionamento do código e hospedagem da interface. |
 
 **Descrição para o cartão do portfólio**  
 Sistema web de gestão de eletrônicos usados, com acompanhamento da coleta à doação ou reciclagem, indicadores de impacto e acesso por ponto de coleta. Desenvolvido com JavaScript, Supabase e PostgreSQL.
